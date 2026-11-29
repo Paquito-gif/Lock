@@ -1,4 +1,4 @@
-// Cloudflare Worker for the Elysian Pyre website (https://lock.paquito-dev.workers.dev)
+// Cloudflare Worker for the Elysian Pyre website (https://elysianpyre.xyz)
 // Deploy: npx wrangler deploy
 {
   "name": "lock",
@@ -9,6 +9,10 @@
     "binding": "ASSETS",
     "run_worker_first": ["/api/*"]
   },
+  "routes": [
+    { "pattern": "elysianpyre.xyz", "custom_domain": true },
+    { "pattern": "www.elysianpyre.xyz", "custom_domain": true }
+  ],
   "kv_namespaces": [
     { "binding": "CONFIG", "id": "cf5874016f9f412db862b13fbc698f6d" }
   ],
