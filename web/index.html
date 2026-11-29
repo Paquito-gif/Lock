@@ -209,6 +209,7 @@ a { color: inherit; }
 .dock { position: fixed; z-index: 20; left: 50%; bottom: calc(18px + env(safe-area-inset-bottom)); transform: translateX(-50%); max-width: calc(100vw - 32px); }
 .dock .glass { display: flex; align-items: center; gap: 10px; padding: 6px 6px 6px 18px; white-space: nowrap; }
 .dock span { font: 500 11px var(--mono); letter-spacing: .12em; text-transform: uppercase; opacity: .7; }
+.dock code:empty { display: none; }
 .dock code { font: 500 12px var(--mono); overflow: hidden; text-overflow: ellipsis; min-width: 0; }
 .dock .go { padding: 9px 16px; border-radius: 999px; background: var(--glow); color: #1a0702; font: 700 12px var(--display); text-decoration: none; }
 .sound { position: fixed; z-index: 20; right: max(18px, env(safe-area-inset-right)); bottom: calc(18px + env(safe-area-inset-bottom)); }
@@ -405,8 +406,8 @@ pre.code .k { color: #ff9a5c; } pre.code .f { color: var(--hot); } pre.code .c {
 
 <footer class="dock">
   <div class="glass">
-    <span>Contract</span>
-    <code data-live-code>Not deployed yet</code>
+    <span>CA</span>
+    <code data-token-ca></code>
     <a class="go" href="app.html">Open the app</a>
   </div>
 </footer>
@@ -472,7 +473,6 @@ fetch('/api/config', { cache: 'no-store' }).then((r) => r.json()).then(({ contra
   const short = `${contract.slice(0, 6)}…${contract.slice(-4)}`, url = `https://elyscan.live/address/${contract}`;
   const set = (sel, html) => document.querySelectorAll(sel).forEach((el) => { el.innerHTML = html; });
   set('[data-live-status]', `<a href="${url}" target="_blank" rel="noopener">Live · ${short}</a>`);
-  set('[data-live-code]', short);
   set('[data-live-tag]', 'Live');
   set('[data-live-where]', `Contract <a href="${url}" target="_blank" rel="noopener">${short}</a> on Elysium`);
   set('[data-live-hint]', 'Connect a wallet on Elysium, pick a token, sign. Nobody else can ever touch your lock.');
