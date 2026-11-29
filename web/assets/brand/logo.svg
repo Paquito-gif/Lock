@@ -1,45 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
-  <defs>
-    <radialGradient id="bg" cx="50%" cy="62%" r="70%">
-      <stop offset="0" stop-color="#3a1206"/>
-      <stop offset=".45" stop-color="#140707"/>
-      <stop offset="1" stop-color="#07050a"/>
-    </radialGradient>
-    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#6b625c"/>
-      <stop offset=".35" stop-color="#e8e2dc"/>
-      <stop offset=".55" stop-color="#a39a93"/>
-      <stop offset="1" stop-color="#4e4743"/>
-    </linearGradient>
-    <linearGradient id="ember" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffe2a8"/>
-      <stop offset=".3" stop-color="#ffb04a"/>
-      <stop offset=".7" stop-color="#ff6a1f"/>
-      <stop offset="1" stop-color="#b8280e"/>
-    </linearGradient>
-    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#fff3d6" stop-opacity=".9"/>
-      <stop offset=".12" stop-color="#fff3d6" stop-opacity="0"/>
-    </linearGradient>
-    <radialGradient id="halo" cx="50%" cy="60%" r="50%">
-      <stop offset="0" stop-color="#ff7a2a" stop-opacity=".55"/>
-      <stop offset="1" stop-color="#ff7a2a" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="18" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-  </defs>
-  <rect width="1024" height="1024" fill="url(#bg)"/>
-  <circle cx="512" cy="600" r="380" fill="url(#halo)"/>
-  <!-- shackle -->
-  <path d="M362 478 V372 A150 150 0 0 1 662 372 V478" fill="none" stroke="url(#steel)" stroke-width="74" stroke-linecap="butt"/>
-  <!-- body -->
-  <g filter="url(#glow)">
-    <rect x="262" y="458" width="500" height="390" rx="78" fill="url(#ember)"/>
-  </g>
-  <rect x="262" y="458" width="500" height="390" rx="78" fill="url(#rim)"/>
-  <!-- keyhole shaped as a flame -->
-  <path d="M512 538 C552 590 600 628 600 694 C600 748 560 786 512 786 C464 786 424 748 424 694 C424 662 440 638 462 618 C462 650 476 670 494 676 C484 628 494 580 512 538 Z" fill="#1a0702"/>
-  <path d="M512 640 C530 664 548 682 548 712 C548 738 532 754 512 754 C492 754 476 738 476 712 C476 694 486 680 496 672 C498 690 504 700 512 702 C506 680 506 660 512 640 Z" fill="#ff8a3d" opacity=".9"/>
+<defs>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd58a"/><stop offset=".45" stop-color="#ff9a45"/><stop offset="1" stop-color="#d9441a"/></linearGradient>
+<linearGradient id="fire" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb04a"/><stop offset=".55" stop-color="#ffe0a0"/><stop offset="1" stop-color="#fff6e0"/></linearGradient>
+<radialGradient id="bgr" cx="50%" cy="66%" r="60%"><stop offset="0" stop-color="#2a0e06"/><stop offset="1" stop-color="#07050a"/></radialGradient>
+<radialGradient id="heat" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ff7a2a" stop-opacity=".55"/><stop offset="1" stop-color="#ff7a2a" stop-opacity="0"/></radialGradient>
+<filter id="gl" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="14" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1024" height="1024" fill="#07050a"/><circle cx="512" cy="640" r="460" fill="url(#heat)" opacity=".35"/>
+<path d="M330 500 V372 A182 182 0 0 1 694 372 V500" fill="none" stroke="url(#metal)" stroke-width="62"/>
+<path d="M276 846 V566 A336 336 0 0 1 512 318 A336 336 0 0 1 748 566 V846 Z" fill="#07050a" stroke="#07050a" stroke-width="44" stroke-linejoin="round"/>
+<path fill-rule="evenodd" fill="url(#metal)" d="M276 846 V566 A336 336 0 0 1 512 318 A336 336 0 0 1 748 566 V846 Z M340 846 V586 A270 270 0 0 1 512 392 A270 270 0 0 1 684 586 V846 Z"/>
+<path d="M370 846 V600 A244 244 0 0 1 512 428 A244 244 0 0 1 654 600 V846" fill="none" stroke="url(#metal)" stroke-width="8" opacity=".55"/>
+<path d="M512 336 L530 362 L512 388 L494 362 Z" fill="#07050a"/>
+<rect x="246" y="846" width="532" height="30" fill="url(#metal)"/>
+<rect x="246" y="876" width="532" height="12" fill="#07050a"/>
+<rect x="206" y="888" width="612" height="44" rx="4" fill="url(#metal)"/>
+<circle cx="512" cy="716" r="150" fill="url(#heat)"/>
+<g filter="url(#gl)"><path d="M512 492 C532 546 560 568 570 604 C578 592 582 578 582 560 C610 600 620 648 618 702 C614 772 568 818 512 818 C456 818 406 772 406 704 C406 658 426 624 450 598 C452 622 460 640 474 650 C470 590 486 536 512 492 Z" fill="url(#fire)"/></g>
+<path d="M512 652 C530 686 554 706 554 744 C554 774 536 794 512 794 C488 794 470 774 470 746 C470 722 484 706 496 696 C498 716 504 726 512 728 C506 704 506 680 512 652 Z" fill="#07050a"/>
 </svg>
