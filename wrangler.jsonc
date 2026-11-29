@@ -9,6 +9,9 @@
     "binding": "ASSETS",
     "run_worker_first": ["/api/*"]
   },
+  // only the custom domain: no public *.workers.dev address
+  "workers_dev": false,
+  "preview_urls": false,
   "routes": [
     { "pattern": "elysianpyre.xyz", "custom_domain": true },
     { "pattern": "www.elysianpyre.xyz", "custom_domain": true }
